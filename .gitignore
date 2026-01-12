@@ -1,0 +1,9 @@
+# Ignore the FAISS index file
+index
+
+# Ignore python cache and environment files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
